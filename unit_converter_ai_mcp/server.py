@@ -4,7 +4,7 @@ import urllib.error as _meter_urlerr
 Unit Converter AI MCP Server — Unit conversion tools."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import time
 from typing import Any
